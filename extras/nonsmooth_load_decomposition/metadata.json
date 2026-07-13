@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_nonsmooth_load_decomposition",
+  "name": "电网负荷模式分解",
+  "tier": "extras",
+  "type": "nonsmooth",
+  "source": "测试题/非平滑优化/问题5_电网负荷模式分解"
+}

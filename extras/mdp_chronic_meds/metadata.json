@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_mdp_chronic_meds",
+  "name": "慢性病动态用药管理",
+  "tier": "extras",
+  "type": "MDP",
+  "source": "测试题/mdp/问题3_慢性病动态用药管理"
+}

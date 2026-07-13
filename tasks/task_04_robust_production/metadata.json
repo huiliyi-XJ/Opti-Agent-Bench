@@ -1,0 +1,10 @@
+{
+  "task_id": "task_04_robust_production",
+  "name": "新产品线投产规划",
+  "type": "鲁棒优化",
+  "difficulty": 4,
+  "has_external_data": false,
+  "oracle_status": "has_solver_and_verifier",
+  "timeout_seconds": 300,
+  "notes": "数据在题干中。oracle/ 有参考求解脚本、标准验证和最优性证明脚本。"
+}

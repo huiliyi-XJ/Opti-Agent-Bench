@@ -1,0 +1,6 @@
+{
+  "objective": 3191.65,
+  "unit": "万元",
+  "sense": "maximize",
+  "note": "Extensive-form MILP reference (PuLP); facilities NJ-M + SZ-L + HF-S"
+}

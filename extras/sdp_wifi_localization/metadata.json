@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_sdp_wifi_localization",
+  "name": "室内WiFi定位",
+  "tier": "extras",
+  "type": "SDP",
+  "source": "测试题/半正定规划/问题2_室内WiFi定位"
+}

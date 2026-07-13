@@ -1,0 +1,10 @@
+{
+  "task_id": "task_06_future_info_grocery",
+  "name": "社区生鲜门店智能补货",
+  "type": "未来信息泄露检测",
+  "difficulty": 3,
+  "has_external_data": true,
+  "oracle_status": "has_data_generator",
+  "timeout_seconds": 600,
+  "notes": "data/ 下有 3 个 CSV 数据文件。oracle/ 有数据生成和测试脚本。"
+}

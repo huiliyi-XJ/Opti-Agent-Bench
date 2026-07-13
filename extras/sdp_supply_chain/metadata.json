@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_sdp_supply_chain",
+  "name": "制造供应链鲁棒优化",
+  "tier": "extras",
+  "type": "SDP",
+  "source": "测试题/半正定规划/问题6_制造供应链鲁棒优化"
+}

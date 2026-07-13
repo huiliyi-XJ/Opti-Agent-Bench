@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_mdp_predictive_maintenance",
+  "name": "生产线设备预测性维护",
+  "tier": "extras",
+  "type": "MDP",
+  "source": "测试题/mdp/问题4_生产线设备预测性维护"
+}

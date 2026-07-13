@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_nonsmooth_coldchain_location",
+  "name": "冷链配送中心选址",
+  "tier": "extras",
+  "type": "nonsmooth",
+  "source": "测试题/非平滑优化/问题6_冷链配送中心选址"
+}

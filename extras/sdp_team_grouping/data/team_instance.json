@@ -1,0 +1,273 @@
+{
+  "description": "项目团队分组：12 名工程师拆分为 A/B 两条产品线，最大化跨线协作总量。",
+  "employees": [
+    {
+      "id": 0,
+      "name": "Alice",
+      "department": "数据",
+      "seniority": "高级"
+    },
+    {
+      "id": 1,
+      "name": "Bob",
+      "department": "前端",
+      "seniority": "中级"
+    },
+    {
+      "id": 2,
+      "name": "Carol",
+      "department": "数据",
+      "seniority": "高级"
+    },
+    {
+      "id": 3,
+      "name": "Dave",
+      "department": "数据",
+      "seniority": "高级"
+    },
+    {
+      "id": 4,
+      "name": "Eve",
+      "department": "前端",
+      "seniority": "初级"
+    },
+    {
+      "id": 5,
+      "name": "Frank",
+      "department": "前端",
+      "seniority": "高级"
+    },
+    {
+      "id": 6,
+      "name": "Grace",
+      "department": "数据",
+      "seniority": "中级"
+    },
+    {
+      "id": 7,
+      "name": "Hank",
+      "department": "后端",
+      "seniority": "初级"
+    },
+    {
+      "id": 8,
+      "name": "Ivy",
+      "department": "数据",
+      "seniority": "高级"
+    },
+    {
+      "id": 9,
+      "name": "Jack",
+      "department": "数据",
+      "seniority": "初级"
+    },
+    {
+      "id": 10,
+      "name": "Karen",
+      "department": "数据",
+      "seniority": "初级"
+    },
+    {
+      "id": 11,
+      "name": "Leo",
+      "department": "数据",
+      "seniority": "中级"
+    }
+  ],
+  "mentor_pairs": [
+    {
+      "mentor_id": 2,
+      "mentor_name": "Carol",
+      "mentee_id": 9,
+      "mentee_name": "Jack"
+    },
+    {
+      "mentor_id": 5,
+      "mentor_name": "Frank",
+      "mentee_id": 4,
+      "mentee_name": "Eve"
+    },
+    {
+      "mentor_id": 6,
+      "mentor_name": "Grace",
+      "mentee_id": 10,
+      "mentee_name": "Karen"
+    }
+  ],
+  "constraints": {
+    "team_size_min": 5,
+    "team_size_max": 7,
+    "min_frontend_per_team": 1,
+    "min_senior_per_team": 2
+  },
+  "collaboration_matrix": [
+    [
+      0,
+      5,
+      7,
+      10,
+      0,
+      3,
+      10,
+      0,
+      8,
+      9,
+      5,
+      8
+    ],
+    [
+      5,
+      0,
+      2,
+      2,
+      7,
+      7,
+      5,
+      0,
+      3,
+      0,
+      5,
+      5
+    ],
+    [
+      7,
+      2,
+      0,
+      5,
+      0,
+      2,
+      5,
+      0,
+      8,
+      5,
+      8,
+      10
+    ],
+    [
+      10,
+      2,
+      5,
+      0,
+      2,
+      0,
+      6,
+      4,
+      8,
+      8,
+      9,
+      7
+    ],
+    [
+      0,
+      7,
+      0,
+      2,
+      0,
+      10,
+      3,
+      3,
+      3,
+      3,
+      0,
+      5
+    ],
+    [
+      3,
+      7,
+      2,
+      0,
+      10,
+      0,
+      3,
+      4,
+      5,
+      5,
+      0,
+      5
+    ],
+    [
+      10,
+      5,
+      5,
+      6,
+      3,
+      3,
+      0,
+      4,
+      9,
+      6,
+      5,
+      8
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      3,
+      4,
+      4,
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      8,
+      3,
+      8,
+      8,
+      3,
+      5,
+      9,
+      2,
+      0,
+      5,
+      5,
+      8
+    ],
+    [
+      9,
+      0,
+      5,
+      8,
+      3,
+      5,
+      6,
+      0,
+      5,
+      0,
+      7,
+      7
+    ],
+    [
+      5,
+      5,
+      8,
+      9,
+      0,
+      0,
+      5,
+      2,
+      5,
+      7,
+      0,
+      5
+    ],
+    [
+      8,
+      5,
+      10,
+      7,
+      5,
+      5,
+      8,
+      0,
+      8,
+      7,
+      5,
+      0
+    ]
+  ]
+}

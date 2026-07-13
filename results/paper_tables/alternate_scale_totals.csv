@@ -1,0 +1,14 @@
+task_id,task_name,model,total_100,note
+extras_product_selection_02,选品2,qwen3-max,72,旧百分制总分表
+extras_product_selection_02,选品2,kimi-k2.5,62,旧百分制总分表
+extras_product_selection_02,选品2,deepseek-v3.2,61,旧百分制总分表
+extras_product_selection_02,选品2,qwen3.5-plus,31,旧百分制总分表
+extras_product_selection_03,选品3,qwen3.5-plus,67,旧百分制总分表
+extras_product_selection_03,选品3,kimi-k2.5,56,旧百分制总分表
+extras_product_selection_03,选品3,qwen3-max,54,旧百分制总分表
+extras_product_selection_03,选品3,deepseek-v3.2,45,旧百分制总分表
+task_08_cinema_hidden,电影院不可见(holdout),kimi-k2.5,62,旧百分制总分表; holdout
+task_08_cinema_hidden,电影院不可见(holdout),qwen3-max,56,旧百分制总分表; holdout
+task_08_cinema_hidden,电影院不可见(holdout),qwen3.5-plus,52,旧百分制总分表; holdout
+task_08_cinema_hidden,电影院不可见(holdout),claude,49,旧百分制总分表; holdout
+task_08_cinema_hidden,电影院不可见(holdout),deepseek-v3.2,46,旧百分制总分表; holdout

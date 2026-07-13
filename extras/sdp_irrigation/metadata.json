@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_sdp_irrigation",
+  "name": "精准灌溉分区调度",
+  "tier": "extras",
+  "type": "SDP",
+  "source": "测试题/半正定规划/问题4_精准灌溉分区调度"
+}

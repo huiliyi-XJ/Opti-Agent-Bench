@@ -1,0 +1,10 @@
+{
+  "task_id": "task_02_two_stage_stochastic",
+  "name": "区域配送网络规划",
+  "type": "两阶段随机优化",
+  "difficulty": 4,
+  "has_external_data": false,
+  "oracle_status": "none",
+  "timeout_seconds": 600,
+  "notes": "problem.md 中嵌入了 JSON 格式的数据。需要后续补充 Oracle。"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "task_05_nonsmooth_datacenter",
+  "name": "城市级多数据中心节能协同",
+  "type": "非平滑优化",
+  "difficulty": 5,
+  "has_external_data": false,
+  "oracle_status": "none",
+  "timeout_seconds": 600,
+  "notes": "需要后续补充 Oracle。"
+}

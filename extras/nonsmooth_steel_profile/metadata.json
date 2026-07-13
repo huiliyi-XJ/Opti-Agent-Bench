@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_nonsmooth_steel_profile",
+  "name": "钢板轧制厚度轮廓修复",
+  "tier": "extras",
+  "type": "nonsmooth",
+  "source": "测试题/非平滑优化/问题3_钢板轧制厚度轮廓修复"
+}

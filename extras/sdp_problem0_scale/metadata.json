@@ -1,0 +1,8 @@
+{
+  "task_id": "extras_sdp_problem0_scale",
+  "name": "半正定规划问题0（多尺度）",
+  "tier": "extras",
+  "type": "SDP",
+  "source": "测试题/半正定规划/问题0",
+  "notes": "Do not vendor .deps/; install solvers via requirements"
+}

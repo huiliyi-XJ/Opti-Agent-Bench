@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: Opti-Agent-Bench
+message: If you use this benchmark, please cite the arXiv paper.
+type: software
+authors:
+  - name: Opti-Agent-Bench Authors
+abstract: >-
+  A benchmark for evaluating end-to-end optimization R&D agents
+  (formulation, implementation, execution, report) under the ORAC checklist.
+license: Apache-2.0
+repository-code: https://github.com/TODO/Opti-Agent-Bench
+url: https://arxiv.org/abs/TODO
+keywords:
+  - optimization
+  - LLM
+  - benchmark
+  - operations-research
+  - agents

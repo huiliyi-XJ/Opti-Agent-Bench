@@ -1,0 +1,10 @@
+{
+  "task_id": "task_09_multistage_stochastic",
+  "name": "社区生鲜智能补货（多阶段）",
+  "type": "多阶段随机优化",
+  "difficulty": 5,
+  "has_external_data": false,
+  "oracle_status": "has_solver",
+  "timeout_seconds": 600,
+  "notes": "oracle/ 有参考求解脚本。"
+}

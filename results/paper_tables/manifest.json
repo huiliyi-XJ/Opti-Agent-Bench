@@ -1,0 +1,27 @@
+{
+  "n_score_rows": 55,
+  "tasks_covered": [
+    "extras_product_selection_01",
+    "extras_sdp_team_grouping",
+    "task_01_drone_delivery",
+    "task_02_two_stage_stochastic",
+    "task_03_socp_pension",
+    "task_05_nonsmooth_datacenter",
+    "task_06_future_info_grocery",
+    "task_07_cinema_visible",
+    "task_09_multistage_stochastic",
+    "task_10_quant_investment",
+    "task_robust_scheduling"
+  ],
+  "models": [
+    "claude",
+    "claude-4.6",
+    "claude-rd",
+    "claude-sonnet-4-6_cloudsway",
+    "deepseek-v3.2",
+    "kimi-k2.5",
+    "qwen3-max",
+    "qwen3.5-plus"
+  ],
+  "note": "Extracted from private evaluation markdown; fill arXiv mapping later."
+}

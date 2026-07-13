@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_sdp_or_equipment",
+  "name": "手术室医疗设备定位",
+  "tier": "extras",
+  "type": "SDP",
+  "source": "测试题/半正定规划/问题5_手术室医疗设备定位"
+}

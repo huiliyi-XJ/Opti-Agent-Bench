@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_mdp_greenhouse",
+  "name": "智能温室气候调控",
+  "tier": "extras",
+  "type": "MDP",
+  "source": "测试题/mdp/问题2_智能温室气候调控"
+}

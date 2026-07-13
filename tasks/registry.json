@@ -1,0 +1,350 @@
+{
+  "version": "0.9.1",
+  "description": "Opti-Agent-Bench public release registry",
+  "main_tasks": [
+    {
+      "task_id": "task_01_drone_delivery",
+      "name": "无人机医疗包裹配送",
+      "type": "MDP (马尔可夫决策过程)",
+      "tier": "main",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 4,
+      "n_data_files": 0,
+      "oracle_files": [
+        "test_correctness.py",
+        "optimal_policy_dp.py",
+        "answer.md",
+        "generate_instances.py"
+      ]
+    },
+    {
+      "task_id": "task_02_two_stage_stochastic",
+      "name": "区域配送网络规划",
+      "type": "两阶段随机优化",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 3,
+      "n_data_files": 0,
+      "oracle_files": [
+        "optimal_value.json",
+        "generate_instances.py",
+        "solve.py"
+      ]
+    },
+    {
+      "task_id": "task_03_socp_pension",
+      "name": "企业年金投资组合配置",
+      "type": "二阶锥优化 (SOCP)",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 4,
+      "n_data_files": 0,
+      "oracle_files": [
+        "problem_01_solve.py",
+        "generate_instances.py",
+        "solve.py",
+        "verify_all_models.py"
+      ]
+    },
+    {
+      "task_id": "task_04_robust_production",
+      "name": "新产品线投产规划",
+      "type": "鲁棒优化",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 3,
+      "n_data_files": 0,
+      "oracle_files": [
+        "verify_optimality_proof.py",
+        "problem_01_solve.py",
+        "verify_standard.py"
+      ]
+    },
+    {
+      "task_id": "task_05_nonsmooth_datacenter",
+      "name": "城市级多数据中心节能协同",
+      "type": "非平滑优化",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 4,
+      "n_data_files": 1,
+      "oracle_files": [
+        "reference_solve.py",
+        "feasibility_check.py",
+        "optimal_value.json",
+        "reference_solution.json"
+      ]
+    },
+    {
+      "task_id": "task_06_future_info_grocery",
+      "name": "社区生鲜门店智能补货",
+      "type": "未来信息泄露检测",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 3,
+      "n_data_files": 2,
+      "oracle_files": [
+        "historical_hidden_truth.csv",
+        "generate_data.py",
+        "diagnose_generated_data.py"
+      ]
+    },
+    {
+      "task_id": "task_07_cinema_visible",
+      "name": "电影院座位编排（可见约束）",
+      "type": "组合优化",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 2,
+      "n_data_files": 0,
+      "oracle_files": [
+        "feasibility_check.py",
+        "generate_instances.py"
+      ]
+    },
+    {
+      "task_id": "task_08_cinema_hidden",
+      "name": "task_08_cinema_hidden",
+      "type": "",
+      "tier": "holdout",
+      "public": false,
+      "has_problem": false,
+      "n_oracle_files": 0,
+      "n_data_files": 0,
+      "oracle_files": []
+    },
+    {
+      "task_id": "task_09_multistage_stochastic",
+      "name": "社区生鲜智能补货（多阶段）",
+      "type": "多阶段随机优化",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 2,
+      "n_data_files": 0,
+      "oracle_files": [
+        "analyze_difficulty.py",
+        "solve.py"
+      ]
+    },
+    {
+      "task_id": "task_10_quant_investment",
+      "name": "量化投资策略设计",
+      "type": "分布鲁棒组合优化",
+      "tier": "appendix",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 2,
+      "n_data_files": 1,
+      "oracle_files": [
+        "generate_instances.py",
+        "reference_solver.py"
+      ]
+    },
+    {
+      "task_id": "task_11_cable_cutting",
+      "name": "电缆盘调度优化",
+      "type": "组合优化 / 在线调度",
+      "tier": "main",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 2,
+      "n_data_files": 3,
+      "oracle_files": [
+        "belady.py",
+        "feasibility_check.py"
+      ]
+    },
+    {
+      "task_id": "task_robust_scheduling",
+      "name": "异构算力集群调度优化",
+      "type": "鲁棒优化 (Robust Optimization)",
+      "tier": "main",
+      "public": true,
+      "has_problem": true,
+      "n_oracle_files": 6,
+      "n_data_files": 1,
+      "oracle_files": [
+        "verify_optimality_proof.py",
+        "eval_generalization.py",
+        "verify_standard.py",
+        "generate_instances.py",
+        "solve.py",
+        "generate_instances_scheduling.py"
+      ]
+    }
+  ],
+  "extras_count": 22,
+  "extras": [
+    {
+      "task_id": "extras_mdp_chronic_meds",
+      "dir": "mdp_chronic_meds",
+      "name": "慢性病动态用药管理",
+      "type": "MDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_mdp_credit_risk",
+      "dir": "mdp_credit_risk",
+      "name": "信贷风控动态授信",
+      "type": "MDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_mdp_fresh_pricing",
+      "dir": "mdp_fresh_pricing",
+      "name": "生鲜动态定价与库存管理",
+      "type": "MDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_mdp_greenhouse",
+      "dir": "mdp_greenhouse",
+      "name": "智能温室气候调控",
+      "type": "MDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_mdp_microgrid",
+      "dir": "mdp_microgrid",
+      "name": "微电网储能调度",
+      "type": "MDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_mdp_predictive_maintenance",
+      "dir": "mdp_predictive_maintenance",
+      "name": "生产线设备预测性维护",
+      "type": "MDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_nonsmooth_auto_insurance",
+      "dir": "nonsmooth_auto_insurance",
+      "name": "车险理赔风险分层定价",
+      "type": "nonsmooth",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_nonsmooth_coldchain_location",
+      "dir": "nonsmooth_coldchain_location",
+      "name": "冷链配送中心选址",
+      "type": "nonsmooth",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_nonsmooth_load_decomposition",
+      "dir": "nonsmooth_load_decomposition",
+      "name": "电网负荷模式分解",
+      "type": "nonsmooth",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_nonsmooth_nir_grain",
+      "dir": "nonsmooth_nir_grain",
+      "name": "粮食品质近红外光谱建模",
+      "type": "nonsmooth",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_nonsmooth_radiotherapy",
+      "dir": "nonsmooth_radiotherapy",
+      "name": "放疗剂量规划",
+      "type": "nonsmooth",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_nonsmooth_steel_profile",
+      "dir": "nonsmooth_steel_profile",
+      "name": "钢板轧制厚度轮廓修复",
+      "type": "nonsmooth",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_product_selection_01",
+      "dir": "product_selection_01",
+      "name": "选品问题1",
+      "type": "CMAB / product selection",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_product_selection_02",
+      "dir": "product_selection_02",
+      "name": "选品问题2",
+      "type": "CMAB / product selection",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_product_selection_03",
+      "dir": "product_selection_03",
+      "name": "选品问题3",
+      "type": "CMAB / product selection",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_sdp_irrigation",
+      "dir": "sdp_irrigation",
+      "name": "精准灌溉分区调度",
+      "type": "SDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_sdp_or_equipment",
+      "dir": "sdp_or_equipment",
+      "name": "手术室医疗设备定位",
+      "type": "SDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_sdp_portfolio_robust",
+      "dir": "sdp_portfolio_robust",
+      "name": "投资组合稳健配置",
+      "type": "SDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_sdp_problem0_scale",
+      "dir": "sdp_problem0_scale",
+      "name": "半正定规划问题0（多尺度）",
+      "type": "SDP",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_sdp_supply_chain",
+      "dir": "sdp_supply_chain",
+      "name": "制造供应链鲁棒优化",
+      "type": "SDP",
+      "has_solve": false
+    },
+    {
+      "task_id": "extras_sdp_team_grouping",
+      "dir": "sdp_team_grouping",
+      "name": "项目团队分组",
+      "type": "SDP / combinatorial",
+      "has_solve": true
+    },
+    {
+      "task_id": "extras_sdp_wifi_localization",
+      "dir": "sdp_wifi_localization",
+      "name": "室内WiFi定位",
+      "type": "SDP",
+      "has_solve": false
+    }
+  ],
+  "release_notes": {
+    "holdout": [
+      "task_08_cinema_hidden"
+    ],
+    "delayed_artifacts": [
+      "task_11_cable_cutting/oracle/cable_optimizer.py"
+    ],
+    "incomplete_oracle": []
+  }
+}

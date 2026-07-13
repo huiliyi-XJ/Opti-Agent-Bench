@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_mdp_microgrid",
+  "name": "微电网储能调度",
+  "tier": "extras",
+  "type": "MDP",
+  "source": "测试题/mdp/问题5_微电网储能调度"
+}

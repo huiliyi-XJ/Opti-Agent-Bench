@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The Opti-Agent-Bench problem statements, instance data under `tasks/*/data/`,
+and associated documentation text (excluding software under `pipeline/` and
+other code) are licensed under CC BY 4.0.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+See `docs/RELEASE_CHECKLIST.md` for delayed / request-only oracle materials.

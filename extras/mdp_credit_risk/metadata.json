@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_mdp_credit_risk",
+  "name": "信贷风控动态授信",
+  "tier": "extras",
+  "type": "MDP",
+  "source": "测试题/mdp/问题7_信贷风控动态授信"
+}

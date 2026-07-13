@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_nonsmooth_nir_grain",
+  "name": "粮食品质近红外光谱建模",
+  "tier": "extras",
+  "type": "nonsmooth",
+  "source": "测试题/非平滑优化/问题2_粮食品质近红外光谱建模"
+}

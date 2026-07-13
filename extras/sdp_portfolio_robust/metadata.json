@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_sdp_portfolio_robust",
+  "name": "投资组合稳健配置",
+  "tier": "extras",
+  "type": "SDP",
+  "source": "测试题/半正定规划/问题3_投资组合稳健配置"
+}

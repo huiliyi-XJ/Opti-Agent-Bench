@@ -1,0 +1,7 @@
+{
+  "task_id": "extras_nonsmooth_radiotherapy",
+  "name": "放疗剂量规划",
+  "tier": "extras",
+  "type": "nonsmooth",
+  "source": "测试题/非平滑优化/问题7_放疗剂量规划"
+}

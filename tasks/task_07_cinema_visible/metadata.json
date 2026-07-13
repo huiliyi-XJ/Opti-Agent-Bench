@@ -1,0 +1,10 @@
+{
+  "task_id": "task_07_cinema_visible",
+  "name": "电影院座位编排（可见约束）",
+  "type": "组合优化",
+  "difficulty": 3,
+  "has_external_data": false,
+  "oracle_status": "none",
+  "timeout_seconds": 300,
+  "notes": "需要后续补充 Oracle。题目描述中学术术语较多，后续需要改写为业务语言。"
+}
