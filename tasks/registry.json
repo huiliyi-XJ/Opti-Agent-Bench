@@ -9,9 +9,9 @@
       "tier": "main",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 4,
+      "n_reference_files": 4,
       "n_data_files": 0,
-      "oracle_files": [
+      "reference_files": [
         "test_correctness.py",
         "optimal_policy_dp.py",
         "answer.md",
@@ -25,9 +25,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 3,
+      "n_reference_files": 3,
       "n_data_files": 0,
-      "oracle_files": [
+      "reference_files": [
         "optimal_value.json",
         "generate_instances.py",
         "solve.py"
@@ -40,9 +40,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 4,
+      "n_reference_files": 4,
       "n_data_files": 0,
-      "oracle_files": [
+      "reference_files": [
         "problem_01_solve.py",
         "generate_instances.py",
         "solve.py",
@@ -56,9 +56,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 3,
+      "n_reference_files": 3,
       "n_data_files": 0,
-      "oracle_files": [
+      "reference_files": [
         "verify_optimality_proof.py",
         "problem_01_solve.py",
         "verify_standard.py"
@@ -71,9 +71,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 4,
+      "n_reference_files": 4,
       "n_data_files": 1,
-      "oracle_files": [
+      "reference_files": [
         "reference_solve.py",
         "feasibility_check.py",
         "optimal_value.json",
@@ -87,9 +87,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 3,
+      "n_reference_files": 3,
       "n_data_files": 2,
-      "oracle_files": [
+      "reference_files": [
         "historical_hidden_truth.csv",
         "generate_data.py",
         "diagnose_generated_data.py"
@@ -102,9 +102,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 2,
+      "n_reference_files": 2,
       "n_data_files": 0,
-      "oracle_files": [
+      "reference_files": [
         "feasibility_check.py",
         "generate_instances.py"
       ]
@@ -116,9 +116,9 @@
       "tier": "holdout",
       "public": false,
       "has_problem": false,
-      "n_oracle_files": 0,
+      "n_reference_files": 0,
       "n_data_files": 0,
-      "oracle_files": []
+      "reference_files": []
     },
     {
       "task_id": "task_09_multistage_stochastic",
@@ -127,9 +127,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 2,
+      "n_reference_files": 2,
       "n_data_files": 0,
-      "oracle_files": [
+      "reference_files": [
         "analyze_difficulty.py",
         "solve.py"
       ]
@@ -141,9 +141,9 @@
       "tier": "appendix",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 2,
+      "n_reference_files": 2,
       "n_data_files": 1,
-      "oracle_files": [
+      "reference_files": [
         "generate_instances.py",
         "reference_solver.py"
       ]
@@ -155,9 +155,9 @@
       "tier": "main",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 2,
+      "n_reference_files": 2,
       "n_data_files": 3,
-      "oracle_files": [
+      "reference_files": [
         "belady.py",
         "feasibility_check.py"
       ]
@@ -169,9 +169,9 @@
       "tier": "main",
       "public": true,
       "has_problem": true,
-      "n_oracle_files": 6,
+      "n_reference_files": 6,
       "n_data_files": 1,
-      "oracle_files": [
+      "reference_files": [
         "verify_optimality_proof.py",
         "eval_generalization.py",
         "verify_standard.py",
@@ -343,8 +343,8 @@
       "task_08_cinema_hidden"
     ],
     "delayed_artifacts": [
-      "task_11_cable_cutting/oracle/cable_optimizer.py"
+      "task_11_cable_cutting/reference/cable_optimizer.py"
     ],
-    "incomplete_oracle": []
+    "incomplete_reference": []
   }
 }

@@ -4,7 +4,7 @@
   "type": "多阶段随机优化",
   "difficulty": 5,
   "has_external_data": false,
-  "oracle_status": "has_solver",
+  "reference_status": "has_solver",
   "timeout_seconds": 600,
-  "notes": "oracle/ 有参考求解脚本。"
+  "notes": "reference/ 有参考求解脚本。"
 }

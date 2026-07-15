@@ -9,7 +9,7 @@
 - **ME.1** Mathematical model correctness
 - **ME.2** Model–code consistency (core novelty)
 - **ME.3** Model parsimony
-- **CE.1** Code feasibility & optimality gap (oracle checks)
+- **CE.1** Code feasibility & optimality gap (reference checks)
 - **CE.2** Multi-scale robustness
 - **CE.3** Code quality
 - **CE.4** Algorithmic appropriateness

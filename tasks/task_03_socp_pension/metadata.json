@@ -4,7 +4,7 @@
   "type": "二阶锥优化 (SOCP)",
   "difficulty": 4,
   "has_external_data": false,
-  "oracle_status": "has_solver_and_verifier",
+  "reference_status": "has_solver_and_verifier",
   "timeout_seconds": 300,
-  "notes": "数据在题干中（资产收益/波动/相关系数矩阵）。oracle/ 有 scipy 参考解和约束验证脚本。"
+  "notes": "数据在题干中（资产收益/波动/相关系数矩阵）。reference/ 有 scipy 参考解和约束验证脚本。"
 }

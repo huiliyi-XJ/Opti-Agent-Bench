@@ -10,4 +10,4 @@ Useful for broader coverage / future papers; **not required** for the main leade
 | `nonsmooth_*` | 非平滑优化（附录题） |
 | `mdp_*` | 额外 MDP 场景 |
 
-Each folder typically has `problem.md`, `metadata.json`, and optionally `oracle/`.
+Each folder typically has `problem.md`, `metadata.json`, and optionally `reference/`.

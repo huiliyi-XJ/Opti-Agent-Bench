@@ -4,7 +4,7 @@
   "type": "组合优化 / 在线调度",
   "difficulty": 4,
   "has_external_data": true,
-  "oracle_status": "has_reference_solver",
+  "reference_status": "has_reference_solver",
   "timeout_seconds": 600,
-  "notes": "反模板设计最佳案例。data/ 下有 orders.csv, reels.csv, substitution.csv。oracle/ 有参考求解器。"
+  "notes": "反模板设计最佳案例。data/ 下有 orders.csv, reels.csv, substitution.csv。reference/ 有参考求解器。"
 }

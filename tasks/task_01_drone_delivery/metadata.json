@@ -4,7 +4,7 @@
   "type": "MDP (马尔可夫决策过程)",
   "difficulty": 5,
   "has_external_data": false,
-  "oracle_status": "has_dp_solution",
+  "reference_status": "has_dp_solution",
   "timeout_seconds": 600,
-  "notes": "problem.md 包含完整题面+参数，数据在题干中。oracle/ 有 DP 参考解和正确性测试。"
+  "notes": "problem.md 包含完整题面+参数，数据在题干中。reference/ 有 DP 参考解和正确性测试。"
 }

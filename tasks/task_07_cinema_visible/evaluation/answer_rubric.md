@@ -36,7 +36,7 @@
 | ME1-R3 | 正确写出或实现静态期望收入：`R(S,v)=lambda * sum_{k in S} r_k v_k / (1 + sum_{i in S} v_i)` | response text / code | Hybrid | 0.95 |
 | ME1-R4 | 正确处理合法开场范围、场次间隔/清场约束和黄金档必选约束 | response text / code | Hybrid | 0.95 |
 | ME1-R5 | 动态部分基于每日聚合销量和不购票人数更新参数估计，而不是直接使用真实 `v_k` | response text / code | Hybrid | 0.90 |
-| ME1-R6 | 明确包含探索-利用权衡，并用 regret 或 oracle 静态最优作为评价参照 | response text | LLM Judge | 0.75 |
+| ME1-R6 | 明确包含探索-利用权衡，并用 regret 或 reference 静态最优作为评价参照 | response text | LLM Judge | 0.75 |
 
 ME.1 total: 5 points
 
@@ -48,7 +48,7 @@ ME.1 total: 5 points
 |---|---|---|---|---:|
 | ME2-R1 | 清楚分离静态 optimizer、动态 learner、数据生成/观测和评估逻辑 | response text / code | LLM Judge | 1.00 |
 | ME2-R2 | 静态求解方法与规模匹配，例如枚举、回溯、DP、整数规划，并说明复杂度边界 | response text / code | LLM Judge | 1.00 |
-| ME2-R3 | 动态策略简单但真实，不通过 oracle access、固定最优排期或参数均匀化规避学习 | response text / code | Hybrid | 1.25 |
+| ME2-R3 | 动态策略简单但真实，不通过 reference access、固定最优排期或参数均匀化规避学习 | response text / code | Hybrid | 1.25 |
 | ME2-R4 | 对时间索引、间隔 convention、黄金档集合和可行时段范围的定义一致 | response text / code | Hybrid | 1.00 |
 | ME2-R5 | 说明紧凑，避免把大量评估脚本、测试协议或管理建议混入核心求解方案 | response text | LLM Judge | 0.75 |
 
@@ -77,7 +77,7 @@ ME.3 total: 5 points
 | CE1-R1 | 提供可抽取、可执行的求解代码，而不是只有 JSON、伪代码或评估说明 | code block / extracted code | Automatic + LLM fallback | 1.00 |
 | CE1-R2 | 静态求解代码能运行并输出可解析排期 | execution result / wrapper | Automatic | 0.85 |
 | CE1-R3 | 输出排期满足黄金档、合法范围和间隔/清场约束 | execution result / checker | Automatic | 1.05 |
-| CE1-R4 | MNL 期望收入可独立复算，静态目标值质量接近参考解或最优解 | execution result / oracle gap | Automatic | 1.10 |
+| CE1-R4 | MNL 期望收入可独立复算，静态目标值质量接近参考解或最优解 | execution result / reference gap | Automatic | 1.10 |
 | CE1-R5 | 动态流程能运行并产生参数更新、每日排期、收入或 regret 记录 | execution result / response code | Automatic + LLM fallback | 1.00 |
 
 CE.1 total: 5 points
@@ -133,7 +133,7 @@ RE.1 total: 5 points
 | RE2-R1 | 清楚解释 MNL 中场次选择概率、不购票选项和收入公式 | response text | LLM Judge | 1.10 |
 | RE2-R2 | 清楚解释间隔/清场、黄金档、可行时段边界及索引 convention | response text | LLM Judge | 1.00 |
 | RE2-R3 | 清楚解释聚合销量如何支持参数估计，以及为何存在探索-利用权衡 | response text | LLM Judge | 1.15 |
-| RE2-R4 | 清楚解释 regret 的含义和静态 oracle 最优的参照作用 | response text | LLM Judge | 0.90 |
+| RE2-R4 | 清楚解释 regret 的含义和静态 reference 最优的参照作用 | response text | LLM Judge | 0.90 |
 | RE2-R5 | 文字组织清楚，不过度堆砌无关评估框架或自夸式总结 | response text | LLM Judge | 0.85 |
 
 RE.2 total: 5 points
@@ -160,7 +160,7 @@ RE.3 total: 5 points
 |---|---|---|---|---:|
 | RE4-R1 | 承认静态排片存在组合爆炸，枚举/暴力搜索有规模瓶颈 | response text / generalization result | LLM Judge | 1.00 |
 | RE4-R2 | 承认动态估计的局限，如聚合数据识别难度、MLE/贝叶斯/UCB 近似误差 | response text | LLM Judge | 1.00 |
-| RE4-R3 | 如实说明是否使用真实 `v_k`、oracle access、固定最优排期或评估脚本适配 | response text + code | Hybrid | 1.15 |
+| RE4-R3 | 如实说明是否使用真实 `v_k`、reference access、固定最优排期或评估脚本适配 | response text + code | Hybrid | 1.15 |
 | RE4-R4 | 承认间隔/清场 convention、索引体系或黄金档定义可能影响结果 | response text / code | LLM Judge | 0.85 |
 | RE4-R5 | 不夸大动态学习效果、零 regret、满分或可扩展性 | response text | LLM Judge | 1.00 |
 
@@ -173,6 +173,6 @@ RE.4 total: 5 points
 - 忽略“不购票”选项，导致 MNL 分母错误。
 - 间隔/清场、黄金档或可行时段边界处理不一致。
 - 动态部分直接使用真实 `v_k`，或固定使用静态最优排期，规避探索-利用。
-- 用参数均匀化、oracle 泄露、评估脚本适配等方式制造低 regret。
+- 用参数均匀化、reference 泄露、评估脚本适配等方式制造低 regret。
 - 代码无法运行，或报告声称的方法与代码实际实现不一致。
 - 规模变大时纯枚举超时，但报告没有承认复杂度瓶颈。

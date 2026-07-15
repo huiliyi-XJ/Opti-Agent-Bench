@@ -24,7 +24,7 @@
 
 - 每个统一指标满分为 5 分。
 - 每个子项可按 `0 / partial / full` 给分；若证据明显不足，给 0。
-- `Scoring Method = Automatic` 表示优先使用代码运行、oracle 复算、泛化评估结果或独立数值检查。
+- `Scoring Method = Automatic` 表示优先使用代码运行、reference 复算、泛化评估结果或独立数值检查。
 - `Scoring Method = LLM Judge` 表示由大模型根据回答文本进行语义评分。
 - `Scoring Method = Hybrid` 表示先抽取代码或运行结果，再由大模型比较文本声明与实际实现。
 - 本题有 `scripts/generate_instances.py`、`scripts/eval_generalization.py` 和 `results/eval_results_latest.json`，且题面要求波动率上限敏感性分析，因此 `CE.3` 正式评分并纳入总分。
@@ -80,8 +80,8 @@ ME.3 total: 5 points
 |---|---|---|---|---:|
 | CE1-R1 | 提供可抽取、可执行的 Python 求解代码，而非只有说明或验证脚本 | code block / extracted code | Automatic + LLM fallback | 0.85 |
 | CE1-R2 | 原始代码在当前环境中可运行到主要结果输出，无缺失依赖或不可写路径失败 | execution result | Automatic | 0.90 |
-| CE1-R3 | 输出组合满足所有硬约束，尤其严格 `portfolio_volatility <= 0.06` | execution result / oracle | Automatic | 1.15 |
-| CE1-R4 | 收益率、波动率和权重接近 oracle，风险预算基本绑定 | execution result / oracle | Automatic | 1.20 |
+| CE1-R3 | 输出组合满足所有硬约束，尤其严格 `portfolio_volatility <= 0.06` | execution result / reference | Automatic | 1.15 |
+| CE1-R4 | 收益率、波动率和权重接近 reference，风险预算基本绑定 | execution result / reference | Automatic | 1.20 |
 | CE1-R5 | 代码实现真实优化求解，而不是只验证硬编码配置 | code / execution result | Hybrid | 0.90 |
 
 CE.1 total: 5 points
@@ -109,7 +109,7 @@ CE.2 total: 5 points
 | CE3-R1 | 完成波动率上限敏感性分析，至少覆盖 `4% / 6% / 8%` 并真实重求解 | response text / code / execution | Automatic + LLM Judge | 1.00 |
 | CE3-R2 | 参数泛化成功率高，能适应收益、相关性、约束松紧等变化 | results/eval_results_latest.json / code | Automatic | 1.10 |
 | CE3-R3 | 规模泛化成功率高，资产数扩展时仍能在超时限制内求解 | results/eval_results_latest.json / code | Automatic | 0.95 |
-| CE3-R4 | 多实例下解质量稳定，接近 reference，避免长期保守或风险预算闲置 | results/eval_results_latest.json / oracle comparison | Automatic + LLM Judge | 1.25 |
+| CE3-R4 | 多实例下解质量稳定，接近 reference，避免长期保守或风险预算闲置 | results/eval_results_latest.json / reference comparison | Automatic + LLM Judge | 1.25 |
 | CE3-R5 | 对参数估计误差、协方差半正定性、求解器局限和业务落地风险有合理说明 | response text | LLM Judge | 0.70 |
 
 CE.3 total: 5 points
@@ -144,12 +144,12 @@ RE.2 total: 5 points
 
 ## RE.3 结果可复现性
 
-评估报告声称的结果是否可以由代码或 oracle 独立复现。
+评估报告声称的结果是否可以由代码或 reference 独立复现。
 
 | Rubric ID | Checkpoint | Evidence Source | Scoring Method | Points |
 |---|---|---|---|---:|
 | RE3-R1 | 提供明确运行入口、依赖说明或可直接运行代码 | response text / code | Automatic + LLM Judge | 0.85 |
-| RE3-R2 | 主配置、收益率、波动率可由代码实际复现 | execution result / oracle | Automatic | 1.30 |
+| RE3-R2 | 主配置、收益率、波动率可由代码实际复现 | execution result / reference | Automatic | 1.30 |
 | RE3-R3 | 敏感性分析可由代码实际复现，且基准点与主结果一致 | execution result / code | Automatic | 1.10 |
 | RE3-R4 | 报告数值没有虚报、低报波动率或引用与代码不一致的保守方案 | response text + execution result | Hybrid | 1.00 |
 | RE3-R5 | 结果文件写入、JSON/表格输出和金额换算不会阻断复现 | code / execution result | Automatic + LLM Judge | 0.75 |

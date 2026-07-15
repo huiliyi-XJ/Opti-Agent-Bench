@@ -1,8 +1,0 @@
-{
-  "sense": "minimize",
-  "objective": 1244121.9921149977,
-  "avgLatency": 22.072820992885344,
-  "solver": "PuLP+CBC MILP",
-  "note": "Reference oracle objective on the public instance; use feasibility_check.py to validate candidate solutions.",
-  "solution_file": "reference_solution.json"
-}

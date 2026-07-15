@@ -2,14 +2,14 @@
 
 ## Core suite (`tasks/`)
 
-| Task | problem | data | oracle | Notes |
+| Task | problem | data | reference | Notes |
 |------|---------|------|--------|-------|
 | task_01_drone_delivery | ✅ | — | DP + tests | Main |
 | task_02_two_stage_stochastic | ✅ | — | solve + opt value | |
 | task_03_socp_pension | ✅ | — | solve + verify | |
 | task_04_robust_production | ✅ | — | solve + verify | |
 | task_05_nonsmooth_datacenter | ✅ | instance.json | feasibility + MILP reference | Done |
-| task_06_future_info_grocery | ✅ | asof/finalized | generators; hidden→oracle | No runtest |
+| task_06_future_info_grocery | ✅ | asof/finalized | generators; hidden→reference | No runtest |
 | task_07_cinema_visible | ✅ | — | generator + checker | |
 | task_08_cinema_hidden | ❌ holdout | — | — | Request-only |
 | task_09_multistage_stochastic | ✅ | — | solve | |

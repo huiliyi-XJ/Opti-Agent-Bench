@@ -4,8 +4,8 @@
   "type": "鲁棒优化 (Robust Optimization)",
   "difficulty": 4,
   "has_external_data": true,
-  "oracle_status": "complete",
+  "reference_status": "complete",
   "timeout_seconds": 300,
-  "oracle_objective": 239.69,
+  "reference_objective": 239.69,
   "description": "在吞吐不确定性下，最小化异构算力集群的总调度成本（资源费+启动费+违约罚金）"
 }

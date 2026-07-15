@@ -44,7 +44,7 @@ python -m pipeline.run \
 | `task_02` … `task_07`, `task_09`, `task_10` | Appendix suite | Open |
 | `task_08_cinema_hidden` | Cinema (hidden constraints) | **Holdout** |
 
-See `tasks/registry.json` and `docs/RELEASE_STATUS.md` for oracle completeness.
+See `tasks/registry.json` and `docs/RELEASE_STATUS.md` for reference completeness.
 
 ## Extras
 
@@ -58,7 +58,7 @@ See `extras/README.md`.
 | `problem.md`, agent-visible `data/`, checkers, most reference solvers | Full cable `cable_optimizer.py` |
 | Aggregated paper tables | Raw model transcripts / robustness dumps |
 | Holdout README for task_08 | Hidden cinema statement (request-only) |
-| Hidden truth for grocery leakage → `oracle/` only | Internal hosts / absolute paths |
+| Hidden truth for grocery leakage → `reference/` only | Internal hosts / absolute paths |
 
 Details: `docs/RELEASE_CHECKLIST.md`, `docs/RELEASE_STATUS.md`.
 

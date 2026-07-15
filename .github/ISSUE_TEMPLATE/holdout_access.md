@@ -1,5 +1,5 @@
 ---
-name: Holdout / delayed oracle access
+name: Holdout / delayed reference access
 about: Request access to restricted tasks or reference solvers
 title: "[Access] "
 labels: access-request

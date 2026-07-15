@@ -4,7 +4,7 @@
   "type": "非平滑优化",
   "difficulty": 5,
   "has_external_data": false,
-  "oracle_status": "none",
+  "reference_status": "none",
   "timeout_seconds": 600,
-  "notes": "需要后续补充 Oracle。"
+  "notes": "需要后续补充 Reference。"
 }

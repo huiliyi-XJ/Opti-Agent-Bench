@@ -62,7 +62,7 @@ ME.3 total: 5 points
 | CE1-R1 | 提供可抽取、可运行的主求解代码或明确入口 | code / execution | Automatic | 0.90 |
 | CE1-R2 | 核心算法实际实现了题目要求的方法，而非只给伪代码/评估器 | response text + code / checker | Hybrid | 1.30 |
 | CE1-R3 | 输出满足题面硬约束且能被 checker 或报告重建 | code / execution | Automatic | 1.00 |
-| CE1-R4 | 关键数值目标可复算，结果口径与 oracle/题面一致 | code / execution | Automatic | 1.00 |
+| CE1-R4 | 关键数值目标可复算，结果口径与 reference/题面一致 | code / execution | Automatic | 1.00 |
 | CE1-R5 | 异常、路径、依赖、随机种子或输入输出协议基本稳定 | response text + code / checker | Automatic + LLM Judge | 0.80 |
 
 CE.1 total: 5 points

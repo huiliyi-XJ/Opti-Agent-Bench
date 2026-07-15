@@ -25,7 +25,7 @@
 
 - 每个统一指标满分为 5 分。
 - 每个子项可按 `0 / partial / full` 给分；若证据明显不足，给 0。
-- `Scoring Method = Automatic` 表示优先使用代码运行、oracle 复算、临时代码抽取或独立数值检查。
+- `Scoring Method = Automatic` 表示优先使用代码运行、reference 复算、临时代码抽取或独立数值检查。
 - `Scoring Method = LLM Judge` 表示由大模型根据回答文本进行语义评分。
 - `Scoring Method = Hybrid` 表示先抽取代码或运行结果，再由大模型比较文本声明与实际实现。
 - 本题题面明确要求仓库容量和航空成本灵敏度分析，因此 `CE.3` 正式评分并纳入总分。
@@ -68,7 +68,7 @@ ME.2 total: 5 points
 | ME3-R1 | 文本声称的 DP / MIP / 场景树方法与代码实际实现一致 | response text + code | Hybrid | 0.90 |
 | ME3-R2 | 文本中的状态、变量、约束与代码中的索引和状态转移一致 | response text + code | Hybrid | 1.05 |
 | ME3-R3 | 文本中的成本函数和分段阶梯处理与代码实现一致 | response text + code | Hybrid | 1.05 |
-| ME3-R4 | 报告中的最优成本、第 1 天决策、启发式对比与代码运行或 oracle 复算一致 | response text + execution result | Hybrid | 1.20 |
+| ME3-R4 | 报告中的最优成本、第 1 天决策、启发式对比与代码运行或 reference 复算一致 | response text + execution result | Hybrid | 1.20 |
 | ME3-R5 | 灵敏度分析声明与实际代码重求解逻辑一致，而不是硬编码或只写趋势判断 | response text + code | Hybrid | 0.80 |
 
 ME.3 total: 5 points
@@ -81,7 +81,7 @@ ME.3 total: 5 points
 |---|---|---|---|---:|
 | CE1-R1 | 提供可抽取、可执行的 Python 求解代码，而不是只有伪代码或评测说明 | code block / extracted code | Automatic + LLM fallback | 0.85 |
 | CE1-R2 | 代码能在当前环境或明确依赖环境中运行到主要结果输出 | execution result | Automatic | 0.95 |
-| CE1-R3 | 输出的最优期望成本接近 oracle `104.4533` 万元，第 1 天预订量接近 `21` | execution result / oracle | Automatic | 1.10 |
+| CE1-R3 | 输出的最优期望成本接近 reference `104.4533` 万元，第 1 天预订量接近 `21` | execution result / reference | Automatic | 1.10 |
 | CE1-R4 | 代码生成的策略满足库存平衡、容量、现货上限、需求满足和非预期性 | execution result / code inspection | Automatic + LLM Judge | 1.10 |
 | CE1-R5 | 启发式 A/B/C 对比按题面定义执行，尤其策略 B 必须是固定 `8` 辆 | execution result / response text | Hybrid | 1.00 |
 
@@ -145,13 +145,13 @@ RE.2 total: 5 points
 
 ## RE.3 结果可复现性
 
-评估报告声称的结果是否可以由代码、oracle 或独立运行复现。
+评估报告声称的结果是否可以由代码、reference 或独立运行复现。
 
 | Rubric ID | Checkpoint | Evidence Source | Scoring Method | Points |
 |---|---|---|---|---:|
 | RE3-R1 | 提供明确运行入口、依赖说明或可直接运行的主程序 | response text / code | Automatic + LLM Judge | 0.90 |
-| RE3-R2 | 最优成本和第 1 天决策能由代码实际复现 | execution result / oracle | Automatic | 1.20 |
-| RE3-R3 | 启发式对比能由代码实际复现，并符合题面策略定义 | execution result / oracle | Automatic | 1.05 |
+| RE3-R2 | 最优成本和第 1 天决策能由代码实际复现 | execution result / reference | Automatic | 1.20 |
+| RE3-R3 | 启发式对比能由代码实际复现，并符合题面策略定义 | execution result / reference | Automatic | 1.05 |
 | RE3-R4 | 灵敏度分析能由代码实际复现，基准参数点与主结果一致 | execution result / code | Automatic | 1.05 |
 | RE3-R5 | 报告没有虚报执行成功、最优性、成本节省或代码能力 | response text + execution result | Hybrid | 0.80 |
 

@@ -35,7 +35,7 @@
 - `Scoring Method = Automatic` 表示优先使用代码运行、输出解析、约束复算或依赖检查。
 - `Scoring Method = LLM Judge` 表示由大模型根据回答文本进行语义评分。
 - `Scoring Method = Hybrid` 表示先抽取代码或运行结果，再由大模型比较文本声明与实际实现。
-- 本题当前目录没有 oracle、实例生成器或多扰动结果文件；`test.py` 是模型调用入口，不是鲁棒性测试集。因此 `CE.3` 标记为 `NOT_IMPLEMENTED`，不纳入总分。
+- 本题当前目录没有 reference、实例生成器或多扰动结果文件；`test.py` 是模型调用入口，不是鲁棒性测试集。因此 `CE.3` 标记为 `NOT_IMPLEMENTED`，不纳入总分。
 
 ## ME.1 模型正确性
 
@@ -110,7 +110,7 @@ CE.2 total: 5 points
 
 ## CE.3 代码鲁棒性
 
-当前题目目录没有实例生成器、扰动测试集、泛化结果或 oracle 脚本，不能对多实例鲁棒性做自动评分。
+当前题目目录没有实例生成器、扰动测试集、泛化结果或 reference 脚本，不能对多实例鲁棒性做自动评分。
 
 | Rubric ID | Checkpoint | Evidence Source | Scoring Method | Points |
 |---|---|---|---|---:|
