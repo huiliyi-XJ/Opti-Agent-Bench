@@ -23,6 +23,6 @@ See `results/paper_tables/` (`per_task_model_scores.csv`, `total_score_matrix.cs
 
 ## Still before GitHub v1.0
 
-- [ ] Fill arXiv URL + authors in README / CITATION.cff (wait for announcement)
+- [x] Fill arXiv URL + authors in README / CITATION.cff — https://arxiv.org/abs/2607.10768
 - [ ] Optional smoke: `python -m pipeline.run` on one task
 - [ ] Tag `v1.0.0` + Zenodo after arXiv ID exists

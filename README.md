@@ -6,7 +6,7 @@ Benchmark for evaluating LLM / R&D-agent **end-to-end optimization** ability:
 
 Evaluated with the **ORAC** checklist (formulation validity + solution validity), not objective value alone.
 
-Paper (arXiv): **TODO — fill URL**
+Paper (arXiv): [https://arxiv.org/abs/2607.10768](https://arxiv.org/abs/2607.10768)
 
 ## Layout
 
@@ -69,14 +69,15 @@ Public statements may enter future training data. Report scores with the release
 ## Citation
 
 ```bibtex
-@misc{optiagentbench2026,
-  title        = {Opti-Agent-Bench: A Benchmark for End-to-End Optimization R\&D Agents},
-  author       = {TODO},
+@misc{fu2026optiagentbench,
+  title        = {Opti-Agent-Bench: Benchmarking End-to-End Optimization R\&D Agents on Real-World Business Problems},
+  author       = {Fu, Yongchang and Huang, Xinjie and Dai, Chengjun and Feng, Chengzhe and Zhang, Junshao and Zhu, Hong},
   year         = {2026},
-  eprint       = {TODO},
+  eprint       = {2607.10768},
   archivePrefix= {arXiv},
   primaryClass = {cs.AI},
-  url          = {https://arxiv.org/abs/TODO}
+  url          = {https://arxiv.org/abs/2607.10768},
+  doi          = {10.48550/arXiv.2607.10768}
 }
 ```
 
